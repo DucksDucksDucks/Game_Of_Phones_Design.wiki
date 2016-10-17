@@ -1,1 +1,1 @@
-[[https://github.com/DucksDucksDucks/Game_Of_Phones_Design/blob/master/Wiki/images/usecasediagram.png?raw=true]]
+[[https://github.com/DucksDucksDucks/Game_Of_Phones_Design/blob/master/Wiki/images/usecasediagram.png]]
