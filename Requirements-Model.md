@@ -1,1 +1,1 @@
-![use case diagram](/images/usecasediagram.png)
+[[https://github.com/DucksDucksDucks/Game_Of_Phones_Design/Wiki/images/usecasediagram.png]]
