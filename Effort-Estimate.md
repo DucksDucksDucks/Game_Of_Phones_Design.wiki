@@ -19,4 +19,4 @@
 | Total                                     |            | 10            |                                                                                          |
 | Total Object Ponts                        |            | 27            |                                                                                          |
 
-Total of four person months
+Total of five person months (adjusted for creating both android and apple applications along with a desktop version)
