@@ -19,4 +19,9 @@
 | Total                                     |            | 10            |                                                                                          |
 | Total Object Ponts                        |            | 27            |                                                                                          |
 
+***
+
 Total of five person months (adjusted for creating both android and apple applications along with a desktop version)
+
+***
+This should come out to 4.25 complete months for a 4.3 person team (since Stephanie will be leaving us 1/3rd of the way through the project) to complete the project.
