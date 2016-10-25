@@ -18,3 +18,5 @@
 | Communication between devices and desktop | 10         | 10            | Communication between desktops, server, and devices                                      |
 | Total                                     |            | 10            |                                                                                          |
 | Total Object Ponts                        |            | 27            |                                                                                          |
+
+Total of four person months
