@@ -1,10 +1,10 @@
-* Phone App Technologies
+### Phone App Technologies
 
 o iOS (none)
 
 o Android (Tutorial)
 
-* Application and Web Development
+### Application and Web Development
 
 o Java (Moderate)
 
@@ -18,7 +18,7 @@ o JQuery (Small Scale)
 
 o Bootstrap (Small Scale)
 
-* Web Server Scripting
+### Web Server Scripting
 
 o PHP (Small Scale)
 
