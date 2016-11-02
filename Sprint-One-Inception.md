@@ -29,7 +29,7 @@ o Android
 
 ### Application and Web Development
 
-  * Java, Eclipse
+  * Java, Eclipse, HTML, as a web application
 
 ### Web Server Scripting
 
@@ -64,3 +64,4 @@ Zach is working on the desktop application and Android application.
 Amelia is working on the web server.
 
 ## When:
+
