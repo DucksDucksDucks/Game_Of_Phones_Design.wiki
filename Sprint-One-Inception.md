@@ -65,3 +65,14 @@ Amelia is working on the web server.
 
 ## When:
 
+Results next Friday;
+
+Shell of desktop application
+
+Database set up
+
+List of web server functions
+
+Swift stuff????
+
+Week after Thanksgiving: planning to be Done.
