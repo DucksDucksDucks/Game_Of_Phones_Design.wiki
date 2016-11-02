@@ -9,4 +9,20 @@
 
 # Technology Plan
 
+### Phone App Technologies
+
+o iOS
+  * Swift
+
+o Android
+  * Android Studio
+
+### Application and Web Development
+
+  * Java, Eclipse
+
+### Web Server Scripting
+
+  * PHP web server
+
 # Effort Estimate
