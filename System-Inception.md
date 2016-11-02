@@ -74,7 +74,7 @@ o Microsoft ASP .NET (None)
 | Total                                     |            | 17            |                                                                                          |
 | Communication between devices and desktop | 10         | 10            | Communication between desktops, server, and devices                                      |
 | Total                                     |            | 10            |                                                                                          |
-| Total Object Ponts                        |            | 27            |                                                                                          |
+| Total Object Points                        |            | 27            |                                                                                          |
 
 ***
 
