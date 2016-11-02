@@ -3,10 +3,20 @@
 
 # Use Case Actors
 
+| Actor   | Description                                                                                                                            |
+| ------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Student | A student is a user who uses the Game of Phones application on their mobile device in a class in order to answer questions             |
+| Teacher | A teacher is a user who uses the Game of Phones application on a terminal in order to create questions for students to answer in class |
+
 # Use Case Description
 
-# Deployment Diagram
+| Use Case                 | Description                                                                                                   |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------- |
+| Answer Questions         | Allows student users to answer displayed questions on their phones.                                           |
+| Ask Student Questions    | Allow teacher users to ask students questions without displaying them.                                        |
 
+# Deployment Diagram
+![Deployment Diagram](https://raw.githubusercontent.com/DucksDucksDucks/Game_Of_Phones_Design/master/Wiki/images/Capture.PNG)
 # Technology Plan
 
 ### Phone App Technologies
