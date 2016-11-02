@@ -1,9 +1,13 @@
+# Use Case Diagram
 [[https://github.com/DucksDucksDucks/Game_Of_Phones_Design/blob/master/Wiki/images/usecasediagram.png]]
 
+# Use Case Actors
 | Actor   | Description                                                                                                                            |
 | ------- | -------------------------------------------------------------------------------------------------------------------------------------- |
 | Student | A student is a user who uses the Game of Phones application on their mobile device in a class in order to answer questions             |
 | Teacher | A teacher is a user who uses the Game of Phones application on a terminal in order to create questions for students to answer in class |
+
+# Use Case Description
 
 | Use Case                 | Description                                                                                                   |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------- |
@@ -17,7 +21,11 @@
 | Edit Questions           | Allows teacher users to edit already created questions.                                                       |
 | Ask Student Questions    | Allow teacher users to ask students questions without displaying them.                                        |
 
+# Deployment Diagram
+
 ![Deployment Diagram](https://raw.githubusercontent.com/DucksDucksDucks/Game_Of_Phones_Design/master/Wiki/images/Capture.PNG)
+
+# Technology Plan
 
 ### Phone App Technologies
 
@@ -44,6 +52,8 @@ o Bootstrap (Small Scale)
 o PHP (Small Scale)
 
 o Microsoft ASP .NET (None)
+
+# Effort Estimate
 
 | Screen/Report                             | Complexity | Object Points | Notes                                                                                    |
 | ----------------------------------------- | ---------- | ------------- | ---------------------------------------------------------------------------------------- |
