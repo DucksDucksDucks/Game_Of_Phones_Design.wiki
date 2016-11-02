@@ -22,7 +22,7 @@
 ### Phone App Technologies
 
 o iOS
-  * Swift
+  * Swift, xCode
 
 o Android
   * Android Studio
@@ -43,3 +43,8 @@ o Android
 | Ask students questions                    | 2          | 2             | Allows teachers to select questions  questions to ask students                           |
 | Communication between devices and desktop | 10         | 10            | Communication between desktops, server, and devices                                      |
 | Total Object Points                        |            | 13            |                                                                                          |
+
+***
+Total of 2.6 person months.
+***
+2.3 months of effort.
