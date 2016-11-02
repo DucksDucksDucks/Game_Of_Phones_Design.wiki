@@ -1,5 +1,5 @@
 # Use Case Diagram
-[[https://github.com/DucksDucksDucks/Game_Of_Phones_Design/blob/master/Wiki/images/Picture1.png?raw=true]]
+[[https://github.com/DucksDucksDucks/Game_Of_Phones_Design/blob/master/Wiki/images/Picture1.png]]
 
 # Use Case Actors
 
