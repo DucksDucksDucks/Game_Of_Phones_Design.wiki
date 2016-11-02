@@ -36,3 +36,10 @@ o Android
   * PHP web server
 
 # Effort Estimate
+
+| Screen/Report                             | Complexity | Object Points | Notes                                                                                    |
+| ----------------------------------------- | ---------- | ------------- | ---------------------------------------------------------------------------------------- |
+|       Multiple Choice Answer            | 1          | 1             | Select answer from list                                                                  |
+| Ask students questions                    | 2          | 2             | Allows teachers to select questions  questions to ask students                           |
+| Communication between devices and desktop | 10         | 10            | Communication between desktops, server, and devices                                      |
+| Total Object Ponts                        |            | 13            |                                                                                          |
