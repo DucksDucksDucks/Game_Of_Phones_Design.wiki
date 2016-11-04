@@ -12,3 +12,29 @@ Decide what we're using for:
 Wednesday (if possible) have tools picked out.
 
 Thursday night or Friday, have meetings to figure out what we're doing next.
+# Who, What, and When
+
+## Who, What:
+
+Josh and Kyle are working on the iOS app.
+
+Stephanie is working on the database design and SQL code.
+
+Zach is working on the desktop application and Android application.
+
+Amelia is working on the web server.
+
+
+## When:
+
+Results next Friday;
+
+Shell of desktop application
+
+Database set up
+
+List of web server functions
+
+Swift stuff????
+
+Week after Thanksgiving: planning to be Done.
