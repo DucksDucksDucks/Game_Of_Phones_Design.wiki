@@ -4,8 +4,10 @@
 
 # Sequence Diagram
 
+## "Ask a Question" Use Case
 ![](https://raw.githubusercontent.com/DucksDucksDucks/Game_Of_Phones_Design/master/Wiki/images/Ask%20a%20Question%20SqDiagram.png)
 
+## "Answer a Question" Use Case
 ![](https://raw.githubusercontent.com/DucksDucksDucks/Game_Of_Phones_Design/master/Wiki/images/Answer%20a%20Question%20SqDiagram.png)
 
 # Component Diagram / Deployment Model
