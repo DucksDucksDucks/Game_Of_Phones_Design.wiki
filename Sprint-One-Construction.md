@@ -1,7 +1,6 @@
-**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
-
 # Requirements
 ## Use Case Model
+![](https://raw.githubusercontent.com/DucksDucksDucks/Game_Of_Phones_Design/master/Wiki/images/Picture1.png)
 ***
 # Analysis
 ## Sequence Diagram (detailed)
