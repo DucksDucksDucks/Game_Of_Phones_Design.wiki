@@ -18,3 +18,16 @@
 # Class Diagram
 
 # Acceptance Plan
+1. Ask Questions
+  * See all the Q's from the database
+  * Pick a Q
+  * Some confirmation that it was successfully submitted
+2. Answer Questions
+  * Can enter a nickname
+  * Get the current question
+  * Input an answer
+  * Some confirmation that it was successfully submitted
+3. Tests
+  * Input invalid answer, make sure the correct error message gets returned
+  * Run through actions on sequence diagram
+  * Check database to see what was entered
