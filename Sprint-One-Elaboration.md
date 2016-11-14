@@ -13,9 +13,12 @@
 # Component Diagram / Deployment Model
 
 ![]
-(https://raw.githubusercontent.com/DucksDucksDucks/Game_Of_Phones_Design/master/Wiki/images/dkfjghgf.PNG)
+(https://raw.githubusercontent.com/DucksDucksDucks/Game_Of_Phones_Design/master/Wiki/images/Depolyment%20Diagram.png)
 
 # Class Diagram
+
+![]
+(https://raw.githubusercontent.com/DucksDucksDucks/Game_Of_Phones_Design/master/Wiki/images/Game%20of%20Phones%20Class%20Diagram.jpg)
 
 # Acceptance Plan
 1. Ask Questions
