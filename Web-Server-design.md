@@ -9,5 +9,7 @@ Methods for sprint one:
 * getQuestionAnswers(question ID); Gets all of the answers for a selected question.
 * sendAnswer(currentqid, device, answer); Sends a selected answer to the current question to the database, associating it with this particular device.
 
-(maybe won't implement yet);
+Methods for sprint two:
+
 * getAllAnswers(); Gets all answers to the current question, along with the device they're associated with. Returns JSON with this information.
+* setDisplayedAnswer(deviceID); Sets the answer associated with that id to "display"
