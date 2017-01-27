@@ -14,3 +14,6 @@
 ## Database
 - displayed answer table (2/10)
 - display questions (3/1)
+
+## Web Server
+- complete sprint 2 methods (3/1)
