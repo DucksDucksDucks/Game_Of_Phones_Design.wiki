@@ -1,3 +1,9 @@
+to-do:
+
+3 sequence diagrams (more detailed, based on classes)
+3 class diagrams (mobile, desktop, web server)
+screen designs (mobile, desktop)
+
 ## iOS App
 - teacher id, question, submit answer (by 2/10)
 - seeing displayed answer (3/1)
