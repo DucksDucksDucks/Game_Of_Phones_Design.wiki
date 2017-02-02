@@ -1,7 +1,7 @@
 to-do:
 
 3 sequence diagrams (more detailed, based on classes)
-3 class diagrams (mobile, desktop, web server)
+2 class diagrams (mobile, desktop)
 screen designs (mobile, desktop)
 
 ## iOS App
