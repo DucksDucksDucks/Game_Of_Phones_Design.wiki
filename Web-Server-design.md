@@ -11,5 +11,5 @@ Methods for sprint one:
 
 Methods for sprint two:
 
-* getAllAnswers(); Gets all answers to the current question, along with the device they're associated with. Returns JSON with this information.
-* setDisplayedAnswer(deviceID); Sets the answer associated with that id to "display"
+* getAllAnswers(deviceID); Input: a deviceID associated with a mothership. Returns the mobile device id, submitted answer, and whether that answer is displayed for each answer associated with the currentquestion.
+* setDisplayedAnswer(deviceID); Sets the answer associated with that deviceID to "display." Returns whether it succeeded.
