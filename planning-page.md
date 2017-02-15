@@ -24,7 +24,7 @@ screen designs (mobile, desktop)
 ## Web Server
 - complete sprint 2 methods (3/1)
 
-### Tenuous Sprint 3 plan:
+# Tenuous Sprint 3 plan:
 High priority:
 - Add and edit questions (desktop)
 - Graph functionality - submit pictures (mobile)
