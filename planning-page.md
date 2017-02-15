@@ -9,7 +9,7 @@ screen designs (mobile, desktop)
 - seeing displayed answer (3/1)
 
 ## Android App
-- fix question display, "question type" (by 2/10)
+- _fix question display, "question type"_
 - seeing displayed answer (3/1)
 
 ## Desktop App
