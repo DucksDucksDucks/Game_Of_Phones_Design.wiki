@@ -13,3 +13,4 @@ Methods for sprint two:
 
 * getAllAnswers(deviceID); Input: a deviceID associated with a mothership. Returns the mobile device id, submitted answer, and whether that answer is displayed for each answer associated with the currentquestion.
 * setDisplayedAnswer(deviceID); Sets the answer associated with that deviceID to "display." Returns whether it succeeded.
+* isAnswerDisplayed(deviceID, questionID); Sends back JSON with the "displayed" field for the answer associated with that device id and question. 0 means "not displayed," 1 means "is displayed."
