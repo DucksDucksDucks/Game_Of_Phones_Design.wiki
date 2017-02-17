@@ -22,7 +22,7 @@ screen designs (mobile, desktop)
 - display questions (3/1)
 
 ## Web Server
-- complete sprint 2 methods (3/1)
+- _complete sprint 2 methods_
 
 # Tenuous Sprint 3 plan:
 High priority:
