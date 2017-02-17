@@ -10,7 +10,7 @@ screen designs (mobile, desktop)
 
 ## Android App
 - _fix question display, "question type"_
-- seeing displayed answer (3/1)
+- _seeing displayed answer_
 
 ## Desktop App
 - selecting current question from database (by 2/10)
